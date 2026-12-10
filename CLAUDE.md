@@ -1,6 +1,6 @@
 # Simple Delivery (GridCode)
 
-One Flutter app for senders, receivers and riders. Flutter 3.27+ (Dart 3.6 pub workspace),
+One Flutter app for senders, receivers and riders. Flutter 3.35+ (verified on 3.50.2, pub workspace),
 Riverpod 2 (Notifier, no codegen), go_router 14.
 
 ## Layout
@@ -17,7 +17,7 @@ Riverpod 2 (Notifier, no codegen), go_router 14.
 
 ```bash
 flutter pub get                       # at the repo root, once for the workspace
-cd apps/simple_delivery && flutter create . --platforms=android,ios --project-name simple_delivery  # first time; then delete test/widget_test.dart
+cd apps/simple_delivery && flutter build apk --release   # android/ is committed; add iOS with flutter create . --platforms=ios
 flutter run
 flutter analyze
 (cd packages/sd_core && dart test) && (cd packages/sd_api && dart test) && (cd apps/simple_delivery && flutter test)
@@ -35,7 +35,9 @@ flutter analyze
 
 ## Status
 
-Written without a local Flutter SDK, so the first `flutter analyze` may surface small fixes.
+`flutter analyze` is clean apart from advisory notices that `package:flutter/material.dart` is deprecated
+in Flutter 3.47+ (kept so the app still builds on 3.35 to 3.46). All tests pass. Widget tests run on a
+fake clock: never await mock API calls directly inside testWidgets (their timers never fire).
 Location, camera, maps, calls and chat are mocked behind interfaces in `lib/core/services.dart`.
 
 ## Writing style

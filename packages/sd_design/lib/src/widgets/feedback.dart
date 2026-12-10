@@ -34,7 +34,7 @@ abstract final class SdToast {
         _current = null;
       }
     });
-    SemanticsService.announce(message, Directionality.of(context));
+    SemanticsService.sendAnnouncement(View.of(context), message, Directionality.of(context));
   }
 }
 

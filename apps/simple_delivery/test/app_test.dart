@@ -19,6 +19,8 @@ void main() {
     expect(find.text('1 OF 6'), findsOneWidget);
 
     await tester.tap(find.text('Skip'));
+    await tester.pump(); // handle the tap, then let the route change and fade run
+    await tester.pump(const Duration(milliseconds: 400));
     await tester.pump(const Duration(milliseconds: 400));
     expect(find.text('Create an Account'), findsOneWidget);
     await _unmount(tester);
@@ -26,9 +28,10 @@ void main() {
 
   testWidgets('a saved rider session reopens on the rider Home', (tester) async {
     final store = MemorySessionStore();
-    final db = MockBackend(latency: Duration.zero);
-    final s = await MockAuthApi(db).login(email: MockBackend.riderEmail, password: MockBackend.riderPassword);
-    await store.writeSession(s, AppMode.rider);
+    // Built directly: widget tests run on a fake clock, so the mock's
+    // timers would never fire outside tester.pump.
+    final musa = MockBackend().usersByEmail[MockBackend.riderEmail]!.profile;
+    await store.writeSession(AuthSession(accessToken: 'test', user: musa), AppMode.rider);
 
     await tester.pumpWidget(ProviderScope(
       overrides: [sessionStoreProvider.overrideWithValue(store)],

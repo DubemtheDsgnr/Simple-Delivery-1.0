@@ -5,19 +5,22 @@ HTML prototype: splash, six onboarding slides, choose your role, then the sender
 
 ## Run it
 
-Needs Flutter 3.27 or newer (Dart 3.6, for pub workspaces).
+Needs Flutter 3.35 or newer. Verified with Flutter 3.50.2: `flutter analyze` has no errors or warnings and all tests pass.
 
 ```bash
 cd simple_delivery
 flutter pub get                       # one get for the whole workspace
 
 cd apps/simple_delivery
-flutter create . --platforms=android,ios --project-name simple_delivery   # first time only
+flutter create . --platforms=ios --project-name simple_delivery   # only if you need iOS; android/ is already in the repo
 flutter run
 ```
 
-`flutter create .` only adds the android/ and ios/ folders; it leaves `lib/` alone. It also adds a
-sample `test/widget_test.dart` that won't compile here, so delete that one file afterwards.
+`flutter create .` only adds platform folders and leaves `lib/` alone. It also adds a sample
+`test/widget_test.dart` that won't compile here, so delete that one file afterwards.
+
+Android release APK: `flutter build apk --release` (currently signed with the debug key; add a
+release keystore before publishing to the Play Store).
 
 ## Try it
 

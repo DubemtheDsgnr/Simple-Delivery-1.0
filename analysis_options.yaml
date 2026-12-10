@@ -11,4 +11,5 @@ linter:
     prefer_const_literals_to_create_immutables: true
     prefer_single_quotes: true
     avoid_print: true
-    sort_child_properties_last: true
+    # SdFormScaffold takes children before its pinned actions on purpose.
+    sort_child_properties_last: false
