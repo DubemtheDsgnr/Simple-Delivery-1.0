@@ -1,0 +1,11 @@
+name: sd_core
+description: Pure Dart domain layer for Simple Delivery. Money in kobo, GridCode, fare and payout rules, models.
+publish_to: none
+version: 0.1.0
+resolution: workspace
+
+environment:
+  sdk: ^3.6.0
+
+dev_dependencies:
+  test: ^1.25.0

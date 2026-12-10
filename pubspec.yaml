@@ -1,0 +1,16 @@
+name: simple_delivery_workspace
+description: Simple Delivery (GridCode) monorepo. One app (sender, receiver and rider) plus shared packages.
+publish_to: none
+
+environment:
+  sdk: ^3.6.0
+
+# Pub workspaces (Dart 3.6+): one lockfile, one `flutter pub get` at the root.
+workspace:
+  - packages/sd_core
+  - packages/sd_api
+  - packages/sd_design
+  - apps/simple_delivery
+
+dev_dependencies:
+  flutter_lints: ^5.0.0

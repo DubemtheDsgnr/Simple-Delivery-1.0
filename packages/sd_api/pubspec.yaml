@@ -1,0 +1,15 @@
+name: sd_api
+description: API contracts for Simple Delivery plus an in-memory mock. The real ASP.NET Core client will implement the same interfaces.
+publish_to: none
+version: 0.1.0
+resolution: workspace
+
+environment:
+  sdk: ^3.6.0
+
+dependencies:
+  sd_core:
+    path: ../sd_core
+
+dev_dependencies:
+  test: ^1.25.0
