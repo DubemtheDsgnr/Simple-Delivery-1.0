@@ -1,27 +1,29 @@
 import 'package:flutter/painting.dart';
 
-/// Colour tokens. The first block is the brand palette; the second block is
-/// the supporting greys and tints used throughout the designs.
+/// Colour tokens. The brand green stays; neutrals, sentiment colours and
+/// surfaces follow the Wise design system (Neptune) foundations.
 abstract final class SdColors {
   // Brand
   static const primary = Color(0xFF0F7A66);
   static const primaryDeep = Color(0xFF0A5B4C);
-  static const ink = Color(0xFF10201C);
-  static const background = Color(0xFFF6F8F7);
-  static const card = Color(0xFFFFFFFF);
-  static const border = Color(0xFFE3E8E6);
+  static const ink = Color(0xFF0E0F0C); // Wise content primary
+  static const background = Color(0xFFFFFFFF); // Wise screen background
+  static const card = Color(0xFFFFFFFF); // sheets, fields, elevated surfaces
+  static const surface = Color(0xFFECF5F3); // Wise neutral: brand green at 8% on white
+  static const border = Color(0xFFE2E2E1); // Wise border neutral
+  static const inputBorder = Color(0xFF868685); // Wise interactive secondary
   static const mint = Color(0xFFDCEFE8);
   static const accent = Color(0xFFF5B82E); // use sparingly
-  static const error = Color(0xFFB3400A);
-  static const danger = Color(0xFFB4232F);
+  static const error = Color(0xFFCB272F); // Wise sentiment negative
+  static const danger = Color(0xFFCB272F);
 
   // Supporting
   static const mintSoft = Color(0xFFEAF2EF); // badges, icon tiles
-  static const textBody = Color(0xFF4A5A55); // paragraphs
-  static const textMuted = Color(0xFF5B6B66); // captions, step text
-  static const textLabel = Color(0xFF33433E); // field labels
-  static const textHint = Color(0xFF8A9A95);
-  static const errorBorder = Color(0xFFD9531E);
+  static const textBody = Color(0xFF454745); // Wise content secondary
+  static const textMuted = Color(0xFF6A6C6A); // Wise content tertiary
+  static const textLabel = Color(0xFF454745); // field labels
+  static const textHint = Color(0xFF868685);
+  static const errorBorder = Color(0xFFCB272F);
   static const disabledFill = Color(0xFFD8E4DF);
   static const disabledText = Color(0xFF5F716B);
   static const track = Color(0xFFDCE3E0); // progress tracks
@@ -30,7 +32,7 @@ abstract final class SdColors {
   static const toggleOff = Color(0xFFC9D6D0);
   static const inkSoft = Color(0xFF2C3C38); // surfaces on ink cards
   static const onPrimaryLine = Color(0xFF4FB39F); // outline on primary
-  static const warnText = Color(0xFF8A6100);
+  static const warnText = Color(0xFF4A3B1C); // Wise warning content
   static const warnBar = Color(0xFFE1A10A);
 
   // Onboarding slide panels
@@ -43,18 +45,18 @@ abstract final class SdColors {
   // Rider lane accents (blue), used on the flow map and rider headers.
   static const rider = Color(0xFF2F6FD6);
   static const riderSoft = Color(0xFFE4EEFA);
-  static const success = Color(0xFF1C8C5E);
-  static const successSoft = Color(0xFFE3F4EC);
-  static const warnSoft = Color(0xFFFFF4DA);
-  static const dangerSoft = Color(0xFFFBE7E9);
+  static const success = Color(0xFF054D28); // Wise sentiment positive
+  static const successSoft = Color(0xFFE2F6D5);
+  static const warnSoft = Color(0xFFFFF7D7);
+  static const dangerSoft = Color(0xFFFBEAEA);
 }
 
 abstract final class SdRadii {
-  /// Every button is a 32px pill, per the latest design pass.
+  /// Buttons are full pills (Wise radius full); 32 is more than half of 52.
   static const button = 32.0;
-  static const field = 12.0;
-  static const card = 14.0;
-  static const cardLarge = 16.0;
+  static const field = 10.0; // Wise radius small
+  static const card = 16.0; // Wise radius medium
+  static const cardLarge = 24.0; // Wise radius large
   static const chip = 10.0;
   static const small = 8.0;
 }

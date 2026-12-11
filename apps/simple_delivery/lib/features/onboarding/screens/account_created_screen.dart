@@ -70,7 +70,7 @@ class AccountCreatedScreen extends ConsumerWidget {
               decoration: BoxDecoration(color: SdColors.ink, borderRadius: BorderRadius.circular(SdRadii.card)),
               child: Column(
                 children: [
-                  Text('YOUR SIMPLE ADDRESS', style: SdText.overline.copyWith(color: const Color(0xFF8FD3C1))),
+                  Text('Your Simple Address', style: SdText.overline.copyWith(color: const Color(0xFF8FD3C1))),
                   const SizedBox(height: 4),
                   Text(code, style: SdText.code.copyWith(fontSize: 22, color: Colors.white)),
                 ],

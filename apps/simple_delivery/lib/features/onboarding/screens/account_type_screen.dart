@@ -19,7 +19,7 @@ class AccountTypeScreen extends ConsumerWidget {
 
     return SdFormScaffold(
       children: [
-        Text('CHOOSE YOUR ROLE', style: SdText.overline.copyWith(color: SdColors.primary)),
+        Text('Choose your role', style: SdText.overline.copyWith(color: SdColors.primary)),
         const SizedBox(height: 6),
         Semantics(header: true, child: Text('Create an Account', style: SdText.title)),
         const SizedBox(height: 14),

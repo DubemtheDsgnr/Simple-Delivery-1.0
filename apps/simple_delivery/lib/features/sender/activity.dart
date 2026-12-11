@@ -92,7 +92,7 @@ class _TripSummaryScreenState extends ConsumerState<TripSummaryScreen> {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Text(d.status.label.toUpperCase(), style: SdText.overline.copyWith(color: Colors.white70)),
+              Text(d.status.label, style: SdText.overline.copyWith(color: Colors.white70)),
               const SizedBox(height: 6),
               Text(d.itemName, style: SdText.title.copyWith(color: Colors.white)),
               const SizedBox(height: 4),

@@ -205,7 +205,7 @@ class _AddressCard extends StatelessWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text('YOUR SIMPLE ADDRESS', style: SdText.overline.copyWith(color: const Color(0xFF8FD3C1))),
+                Text('Your Simple Address', style: SdText.overline.copyWith(color: const Color(0xFF8FD3C1))),
                 const SizedBox(height: 6),
                 Text(code!, style: SdText.code.copyWith(color: Colors.white, fontSize: 22)),
               ],

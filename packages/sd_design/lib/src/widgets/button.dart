@@ -13,7 +13,7 @@ enum SdButtonVariant {
   /// White fill, primary text. Used on green or ink backgrounds.
   inverse,
 
-  /// Transparent with a 1px outline. Secondary choice.
+  /// Secondary choice. Wise style: soft green fill, no outline.
   outline,
 
   /// Transparent with a 1px light outline, for use on the green splash.
@@ -59,7 +59,7 @@ class SdButton extends StatelessWidget {
       SdButtonVariant.primary => (SdColors.primary, Colors.white, BorderSide.none),
       SdButtonVariant.dark => (SdColors.ink, Colors.white, BorderSide.none),
       SdButtonVariant.inverse => (Colors.white, SdColors.primary, BorderSide.none),
-      SdButtonVariant.outline => (SdColors.card, SdColors.ink, const BorderSide(color: SdColors.chipBorder)),
+      SdButtonVariant.outline => (SdColors.mint, SdColors.primaryDeep, BorderSide.none), // Wise secondary: filled, no outline
       SdButtonVariant.outlineOnPrimary => (Colors.transparent, Colors.white, const BorderSide(color: SdColors.onPrimaryLine)),
       SdButtonVariant.text => (Colors.transparent, SdColors.primary, BorderSide.none),
     };

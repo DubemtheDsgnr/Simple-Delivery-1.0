@@ -118,7 +118,7 @@ class _IntroScreenState extends State<IntroScreen> {
                                 child: Center(child: SlideArt(scene: s.scene)),
                               ),
                               const SizedBox(height: 28),
-                              Text('${i + 1} of ${_slides.length}'.toUpperCase(), style: SdText.overline.copyWith(color: SdColors.primary)),
+                              Text('${i + 1} of ${_slides.length}', style: SdText.overline.copyWith(color: SdColors.primary)),
                               const SizedBox(height: 8),
                               Semantics(header: true, child: Text(s.title, style: SdText.display)),
                               const SizedBox(height: 10),

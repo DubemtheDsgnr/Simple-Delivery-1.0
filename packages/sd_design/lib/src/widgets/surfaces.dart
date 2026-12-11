@@ -4,15 +4,15 @@ import '../icons.dart';
 import '../tokens.dart';
 import '../typography.dart';
 
-/// White card, 1px hairline, 14px corners.
+/// Wise style card: neutral tint, no border, 16px corners.
 class SdCard extends StatelessWidget {
   const SdCard({
     super.key,
     required this.child,
     this.padding = const EdgeInsets.all(16),
     this.onTap,
-    this.color = SdColors.card,
-    this.borderColor = SdColors.border,
+    this.color = SdColors.surface,
+    this.borderColor,
     this.radius = SdRadii.card,
   });
 
@@ -48,10 +48,10 @@ class SdBadge extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return DecoratedBox(
-      decoration: BoxDecoration(color: background, borderRadius: BorderRadius.circular(6)),
+      decoration: BoxDecoration(color: background, borderRadius: BorderRadius.circular(8)),
       child: Padding(
-        padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
-        child: Text(text, style: SdText.caption.copyWith(fontSize: 11, fontWeight: FontWeight.w600, color: foreground)),
+        padding: const EdgeInsets.symmetric(horizontal: 9, vertical: 4),
+        child: Text(text, style: SdText.caption.copyWith(fontSize: 12, fontWeight: FontWeight.w600, color: foreground)),
       ),
     );
   }
@@ -78,7 +78,7 @@ class SdIconTile extends StatelessWidget {
   }
 }
 
-/// 44px round back button with a hairline border.
+/// 44px round back button on a neutral fill (Wise style).
 class SdBackButton extends StatelessWidget {
   const SdBackButton({super.key, required this.onPressed});
 
@@ -90,8 +90,8 @@ class SdBackButton extends StatelessWidget {
       button: true,
       label: 'Back',
       child: Material(
-        color: SdColors.card,
-        shape: const CircleBorder(side: BorderSide(color: SdColors.border)),
+        color: SdColors.surface,
+        shape: const CircleBorder(),
         clipBehavior: Clip.antiAlias,
         child: InkWell(
           onTap: onPressed,

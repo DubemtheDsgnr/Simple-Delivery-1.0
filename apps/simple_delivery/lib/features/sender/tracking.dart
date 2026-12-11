@@ -95,7 +95,7 @@ class _TrackBody extends ConsumerWidget {
           SdDarkCard(
             child: Column(
               children: [
-                Text(delivered ? 'HANDOVER CONFIRMED' : 'YOUR HANDOVER PIN', style: SdText.overline.copyWith(color: const Color(0xFF8FD3C1))),
+                Text(delivered ? 'Handover confirmed' : 'Your handover PIN', style: SdText.overline.copyWith(color: const Color(0xFF8FD3C1))),
                 const SizedBox(height: 8),
                 Text(delivered ? '✓' : d.pin, style: SdText.code.copyWith(color: Colors.white, fontSize: 32, letterSpacing: 10)),
                 const SizedBox(height: 6),

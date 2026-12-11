@@ -40,7 +40,7 @@ class SdOtpBoxes extends StatelessWidget {
     } else if (ch.isNotEmpty) {
       border = SdColors.dashed;
     } else {
-      border = SdColors.border;
+      border = SdColors.inputBorder;
     }
     return AnimatedContainer(
       duration: const Duration(milliseconds: 150),
@@ -85,7 +85,7 @@ class SdKeypad extends StatelessWidget {
               color: SdColors.card,
               shape: RoundedRectangleBorder(
                 borderRadius: BorderRadius.circular(SdRadii.field),
-                side: const BorderSide(color: SdColors.border),
+                side: const BorderSide(color: SdColors.inputBorder),
               ),
               clipBehavior: Clip.antiAlias,
               child: InkWell(

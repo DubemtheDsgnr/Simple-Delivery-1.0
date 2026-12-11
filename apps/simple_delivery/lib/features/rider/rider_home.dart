@@ -59,7 +59,7 @@ class RiderHomeTab extends ConsumerWidget {
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
-                          Text('TODAY’S EARNINGS', style: SdText.overline.copyWith(color: Colors.white70)),
+                          Text('Today’s earnings', style: SdText.overline.copyWith(color: Colors.white70)),
                           const SizedBox(height: 6),
                           Text((wallet?.today ?? Kobo.zero).format(), style: SdText.display.copyWith(color: Colors.white)),
                           const SizedBox(height: 4),
@@ -253,7 +253,7 @@ class RiderTripScreen extends ConsumerWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text('YOU EARNED', style: SdText.overline.copyWith(color: Colors.white70)),
+                Text('You earned', style: SdText.overline.copyWith(color: Colors.white70)),
                 const SizedBox(height: 6),
                 Text(riderPayout(j.riderFare).format(), style: SdText.display.copyWith(color: Colors.white)),
                 const SizedBox(height: 4),
