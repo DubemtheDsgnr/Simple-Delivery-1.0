@@ -642,7 +642,7 @@ class _Delivered extends StatelessWidget {
           SdDarkCard(
             child: Column(
               children: [
-                Text('PAID TO WALLET', style: SdText.overline.copyWith(color: Colors.white70)),
+                Text('Paid to wallet', style: SdText.overline.copyWith(color: Colors.white70)),
                 const SizedBox(height: 6),
                 Text(payout.format(), style: SdText.display.copyWith(color: Colors.white, fontSize: 30)),
               ],

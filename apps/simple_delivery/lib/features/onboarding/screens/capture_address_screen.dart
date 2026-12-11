@@ -163,7 +163,7 @@ class _AddressCard extends StatelessWidget {
           children: [
             Row(
               children: [
-                Expanded(child: Text('YOUR SIMPLE ADDRESS', style: SdText.overline)),
+                Expanded(child: Text('Your Simple Address', style: SdText.overline)),
                 SdBadge('Verified · ±${address.accuracyMetres.round()} m'),
               ],
             ),

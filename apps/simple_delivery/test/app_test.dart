@@ -16,7 +16,7 @@ void main() {
     await tester.pump(const Duration(seconds: 3));
     await tester.pump(const Duration(milliseconds: 400));
     expect(find.text('Your address, as a simple code'), findsOneWidget);
-    expect(find.text('1 OF 6'), findsOneWidget);
+    expect(find.text('1 of 6'), findsOneWidget);
 
     await tester.tap(find.text('Skip'));
     await tester.pump(); // handle the tap, then let the route change and fade run

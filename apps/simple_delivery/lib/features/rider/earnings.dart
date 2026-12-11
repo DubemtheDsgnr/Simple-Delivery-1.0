@@ -25,7 +25,7 @@ class EarningsTab extends ConsumerWidget {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Text('WALLET BALANCE', style: SdText.overline.copyWith(color: Colors.white70)),
+              Text('Wallet balance', style: SdText.overline.copyWith(color: Colors.white70)),
               const SizedBox(height: 6),
               Text((w?.balance ?? Kobo.zero).format(), style: SdText.display.copyWith(color: Colors.white, fontSize: 30)),
               const SizedBox(height: 14),

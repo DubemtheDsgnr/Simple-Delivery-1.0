@@ -29,7 +29,10 @@ flutter analyze
 * Sender total = rider fare + 7.5% VAT + bank fee (1.5% + ₦100) + 3.5% platform fee. ₦2,450 → ₦2,856.25.
 * Rider payout = fare minus 3.5%. ₦2,850 → ₦2,750.25. Withdrawal fee ₦50.
 * GridCode format XXXX-XXXX. Quotes last 40s, job offers 30s, arrival wait 5 min, handover PIN 4 digits.
-* Colours: primary #0F7A66, deep #0A5B4C, ink #10201C. Buttons 52px tall with 32px corners; cards 14 to 16px.
+* Style follows the Wise design system (Neptune) with our own green: primary #0F7A66, deep #0A5B4C, ink #0E0F0C,
+  greys #454745 and #6A6C6A, white screens, flat cards tinted #ECF5F3 with no border, inputs with a #868685 border.
+  Buttons 52px tall, full pill; secondary buttons are filled #DCEFE8. Radii 10 (fields), 16 (cards), 24 (sheets).
+  Group labels are sentence case at 14/600, never spaced capitals.
 * Screens never hard code paths: use `Routes`. Screens never import mocks directly: use the providers.
 * Back from the first signup step goes to Choose your role, never the onboarding slides.
 

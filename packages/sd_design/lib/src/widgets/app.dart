@@ -92,7 +92,7 @@ class SdSectionLabel extends StatelessWidget {
         padding: const EdgeInsets.only(top: 18, bottom: 8),
         child: Row(
           children: [
-            Expanded(child: Text(text.toUpperCase(), style: SdText.overline)),
+            Expanded(child: Text(text, style: SdText.overline)),
             if (trailing != null) trailing!,
           ],
         ),
